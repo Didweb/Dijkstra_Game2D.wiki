@@ -8,4 +8,5 @@
 
 ----
 
+* [:uk: Home English](https://github.com/Didweb/Dijkstra_Game2D/wiki/Home--English)
 * [How to use it](https://github.com/Didweb/Dijkstra_Game2D/wiki/How-to-use-it)
