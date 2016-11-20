@@ -1,1 +1,1 @@
-* Cómo utilizar el código.
+* [Cómo utilizar el código](https://github.com/Didweb/Dijkstra_Game2D/wiki/C%C3%B3mo-utilizar-el-c%C3%B3digo).
