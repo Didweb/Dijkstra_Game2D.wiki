@@ -26,4 +26,4 @@ In dieser Version können die Bewegungen werden nur seitlich, niemals diagonal.
 
 Nicht bereit für Karten mit isometrischen Perspektive.
 
-Wenn ich Zeit habe implementare ich diese Verbesserungen, oder wenn jemand ermutigt sie zu implementieren ...: grinsend:
+Wenn ich Zeit habe implementare ich diese Verbesserungen, oder wenn jemand ermutigt sie zu implementieren ... :grinsend: 
