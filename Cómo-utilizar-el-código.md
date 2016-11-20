@@ -62,3 +62,5 @@ Luego puedes obtener, aunque son los mismos valores que y ase pasaron como pará
 Cómo es lógico si el objetivo esta en movimiento se ha de generar el código en cada *loop* del juego o bien cada vez que el objetivo cambie de posición. Si por lo contrario el objetivo es estático se puede generar fuera de el *loop* generandolo una única vez.
 
 Se ha de tener en cuenta que hablamos de Tiles y no de pixeles.
+
+También se ha de tener en cuenta que las casillas con obstáculos tendrán un valor -1. Por lo tanto el personaje ha de buscar la casilla con el valor más bajo pero igual o mayor que 0.
