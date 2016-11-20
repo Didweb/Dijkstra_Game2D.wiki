@@ -61,3 +61,5 @@ Then you can get, although they are the same values ​​as and ase passed as p
 Of course, if the target is in motion, the code must be generated in each *loop* of the game or whenever the target changes its position. If on the contrary the objective is static it can be generated outside the *loop* generating it only once.
 
 It must be taken into account that we are talking about Tiles and not pixels.
+
+It should also be noted that the boxes with obstacles will have a value of -1. Therefore the character has to look for the box with the lowest value but equal to or greater than 0.
