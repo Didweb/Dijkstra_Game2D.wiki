@@ -59,6 +59,6 @@ Dann können Sie bekommen, obwohl sie die gleichen Werte übergeben als Paramete
 
 # Hinweis
 
-Wie ist es logisch, wenn das Ziel in Bewegungscode in jedem Spiel *Schleife* generieren müssen oder jede Zeitposition das Ziel ändert. Wenn im Gegenteil das Ziel statisch ist, kann außerhalb der Schleife erzeugt werden * * es einmal erzeugt wird.
+Wie ist es logisch, wenn das Ziel in Bewegungscode in jedem Spiel *Schleife* generieren müssen oder jede Zeitposition das Ziel ändert. Wenn im Gegenteil das Ziel statisch ist, kann außerhalb der Schleife erzeugt werden  es einmal erzeugt wird.
 
 Es ist daran zu erinnern, dass wir über Fliesen und nicht Pixel sprechen.
