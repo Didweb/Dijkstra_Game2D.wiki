@@ -5,3 +5,7 @@
 
 * [:de: Home](https://github.com/Didweb/Dijkstra_Game2D/wiki/Home-Deutsch)
 * [Wie zu verwenden](https://github.com/Didweb/Dijkstra_Game2D/wiki/Wie-zu-verwenden)
+
+----
+
+* [How to use it](https://github.com/Didweb/Dijkstra_Game2D/wiki/How-to-use-it)
