@@ -62,3 +62,5 @@ Dann können Sie bekommen, obwohl sie die gleichen Werte übergeben als Paramete
 Wie ist es logisch, wenn das Ziel in Bewegungscode in jedem Spiel *Schleife* generieren müssen oder jede Zeitposition das Ziel ändert. Wenn im Gegenteil das Ziel statisch ist, kann außerhalb der Schleife erzeugt werden  es einmal erzeugt wird.
 
 Es ist daran zu erinnern, dass wir über Fliesen und nicht Pixel sprechen.
+
+Es muss auch bedenken, dass die Boxen mit Hindernissen einen Wert von -1 haben. So hat der Charakter die Box mit dem niedrigsten Wert zu finden, aber gleich oder größer als 0 ist.
